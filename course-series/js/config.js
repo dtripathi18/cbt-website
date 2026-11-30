@@ -189,7 +189,7 @@ const COURSE_SERIES_CONFIG = {
     body: 'Thank you for participating in "CBT Course Series 2026" from 8th - 10th Dec 2026. Please share your feedback on today\'s module.',
     // "Last attended" dropdown runs from this year up to the year before
     // the event (the event year comes from the first day's date).
-    firstEditionYear: 2014,
+    firstEditionYear: 2015,
     ratingHint: "Please rate the following based on your experience at the CBT Course Series 2026",
     ratingScale: ["Very Satisfied", "Satisfied", "Average", "Not Satisfied"],
     // `key` is the field name sent to the Sheet - keep it stable once

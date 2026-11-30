@@ -56,6 +56,7 @@
   }));
 
   // ---- Module attended: the active day's modules only ----
+  document.getElementById("moduleHeadingDay").textContent = day.label;
   document.getElementById("moduleDayHeading").textContent = `${day.label} - ${day.date}`;
   const moduleList = document.getElementById("moduleList");
   const moduleOptions = [
