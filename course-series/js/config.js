@@ -184,7 +184,7 @@ const COURSE_SERIES_CONFIG = {
   feedback: {
     // CHANGE THIS EACH DAY before sharing the link: 1, 2 or 3 picks which
     // day's modules (from js/programme-data.js) the page lists.
-    activeDay: 2,
+    activeDay: 3,
     heading: "Course Feedback",
     body: 'Thank you for participating in "CBT Course Series 2026" from 8th - 10th Dec 2026. Please share your feedback on today\'s module.',
     // "Last attended" dropdown runs from this year up to the year before
